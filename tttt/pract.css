@@ -1,0 +1,82 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    min-height: 100vh;
+    padding: 40px;
+}
+
+/* Heading */
+h1{
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+    font-size: 40px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+/* Main List */
+ol{
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Course Names */
+ol > li{
+    font-size: 24px;
+    font-weight: bold;
+    color: #0d47a1;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* Sub Lists */
+ul{
+    margin-left: 30px;
+    margin-bottom: 15px;
+}
+
+ul li{
+    font-size: 18px;
+    color: #444;
+    padding: 8px;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+ul li:hover{
+    background-color: #e3f2fd;
+    color: #1565c0;
+    border-radius: 5px;
+    transform: translateX(10px);
+}
+
+/* Responsive */
+@media(max-width: 768px){
+    body{
+        padding: 20px;
+    }
+
+    h1{
+        font-size: 30px;
+    }
+
+    ol > li{
+        font-size: 20px;
+    }
+
+    ul li{
+        font-size: 16px;
+    }
+}
